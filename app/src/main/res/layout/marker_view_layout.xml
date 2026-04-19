@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/tooltip_background"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="12dp"
+    android:paddingBottom="16dp"
+    android:gravity="center_horizontal"
+    android:minWidth="160dp">
+
+    <!-- Total (Primary Info) -->
+    <TextView
+        android:id="@+id/tv_total"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total: 100"
+        android:textColor="#1A1A1A"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center" />
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E5E5E5"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Found -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <!-- Color dot -->
+        <View
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:background="#7B61FF"
+            android:layout_marginEnd="10dp"
+            android:backgroundTint="#7B61FF" />
+
+        <TextView
+            android:id="@+id/tv_found"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Found: 40"
+            android:textColor="#4D4D4D"
+            android:textSize="13sp"
+            android:fontFamily="sans-serif"
+            android:textStyle="normal" />
+    </LinearLayout>
+
+    <!-- Not Found -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="6dp">
+
+        <!-- Color dot -->
+        <View
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:background="#FF8A65"
+            android:layout_marginEnd="10dp"
+            android:backgroundTint="#FF8A65" />
+
+        <TextView
+            android:id="@+id/tv_not_found"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Not Found: 50"
+            android:textColor="#4D4D4D"
+            android:textSize="13sp"
+            android:fontFamily="sans-serif"
+            android:textStyle="normal" />
+    </LinearLayout>
+
+    <!-- Invalid -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="6dp">
+
+        <!-- Color dot -->
+        <View
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:background="#FFB74D"
+            android:layout_marginEnd="10dp"
+            android:backgroundTint="#FFB74D" />
+
+        <TextView
+            android:id="@+id/tv_invalid"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Invalid: 10"
+            android:textColor="#4D4D4D"
+            android:textSize="13sp"
+            android:fontFamily="sans-serif"
+            android:textStyle="normal" />
+    </LinearLayout>
+
+</LinearLayout>
